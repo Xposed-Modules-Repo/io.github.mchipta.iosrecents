@@ -1,5 +1,7 @@
 # HyperOS Recents
 
+[![Telegram channel — HyperOS Lab](https://img.shields.io/badge/Telegram-Channel-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_mods) [![Telegram chat — HyperOS Lab Chat](https://img.shields.io/badge/Telegram-Chat-167DB0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_chat)
+
 Оформление штатного экрана «Недавние» в стиле iOS.
 
 Установите APK из Releases, включите в LSPosed только для `com.miui.home`. Перезапустите лаунчер и откройте «Недавние».
